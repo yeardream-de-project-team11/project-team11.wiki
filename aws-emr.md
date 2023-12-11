@@ -8,7 +8,7 @@ aws emr 생성
 
 
 
-'''python
+```python
 print("test")
-'''
+```
 
