@@ -13,7 +13,7 @@ AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
 ```
 airflow web 확인 : ec2 ip:8080/
 
-### amazon 환경 설정 추가 후 재실행
+### amazon 환경 설정 추가
 ```
 docker compose down
 
