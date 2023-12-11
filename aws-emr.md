@@ -12,3 +12,5 @@ aws emr 생성
 print("test")
 ```
 
+
+***AWS EMR
