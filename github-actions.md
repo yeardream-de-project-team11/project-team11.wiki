@@ -1,8 +1,8 @@
-github actions CICD 도커 이미지 빌드 배포하기
+### github actions CICD 도커 이미지 빌드 배포하기
 
 
 ![image](https://github.com/yeardream-de-project-team11/project-team11/assets/89466243/c3ca6db1-1f48-4c33-9671-cec8a748e071)
-docker 형식의 git repo 생성 
+### docker 형식의 git repo 생성 
 
 
 ![image](https://github.com/yeardream-de-project-team11/project-team11/assets/89466243/2fe4e4c4-7c1e-4cd5-b4ed-ab4e9e68c26b)
