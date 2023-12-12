@@ -11,10 +11,10 @@
 
 
 ![image](https://github.com/yeardream-de-project-team11/project-team11/assets/89466243/1f93f79e-3858-4dcd-a466-f07227b5ff01)
-actions로 이동행 github actions 생성 작성 후 커밋
+### actions로 이동행 github actions 생성 작성 후 커밋
 
 ![image](https://github.com/yeardream-de-project-team11/project-team11/assets/89466243/43261653-8260-4f6e-965a-1b7607ea8421)
-작동하는걸 확인할 수 있음
+### 작동하는걸 확인할 수 있음
 
 
 
