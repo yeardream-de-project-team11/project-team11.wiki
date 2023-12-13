@@ -31,7 +31,7 @@ vim requirements-local.txt
 
 cd superset
 
-docker compose up
+docker compose -f docker-compose-non-dev.yml up
 ```
 
 ip:8088 실행 확인
