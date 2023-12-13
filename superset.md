@@ -5,11 +5,8 @@ https://superset.apache.org/docs/installation/installing-superset-using-docker-c
 ### ec2 ubuntu 환경에 docker를 사용해 설치 진행
 ```
 git clone https://github.com/apache/superset.git
-
 cd superset
-
 docker compose -f docker-compose-non-dev.yml pull
-
 docker compose -f docker-compose-non-dev.yml up
 ```
 ip:8088 실행 확인
@@ -24,13 +21,11 @@ docker compose down -v
 
 # pwd 현재 폴더 확인 후 superset/docker 진입
 cd superset/docker
-
 vim requirements-local.txt
 # pyathena[pandas] 입력
 # PyAthenaJDBC 입력
 
 cd superset
-
 docker compose -f docker-compose-non-dev.yml up
 ```
 
