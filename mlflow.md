@@ -149,9 +149,10 @@ print("Model saved in run %s" % mlflow.active_run().info.run_uuid)
 model에 할당된 run_id를 사용해서 서빙
 ```mlflow models serve -m runs:/<run_id>/model -p 1234```
 
-docker compose 파일에서 서빙방법
-SERVICE_TYPE 환경변수를 serving으로하고
- MODEL_RUN_ID를 입력
+docker compose 파일 서빙으로 실행
+* SERVICE_TYPE 환경변수를 serving으로하고
+* MODEL_RUN_ID를 입력
+* MLFLOW_TRACKING_URI 입력
 ```
   serving1:
       <<: *build_img
