@@ -4,12 +4,12 @@ mlflow용 도커 이미지를 생성
 
 이미지 용량줄이기 위해 debian:stable-slim 이미지사용
 
-ENV AWS_ACCESS_KEY_ID or AWS_SECRET_ACCESS_KEY :  AWS 서비스를 사용하기 위한 인증 정보
-ENV BACKEND_URI : MLflow에서 사용하는 데이터베이스의 위치를 지정
-ENV ARTIFACT_ROOT : MLflow의 아티펙트 저장위치
-ENV MLFLOW_TRACKING_URI : MLflow의 트래킹 서버의 URI
-ENV MODEL_RUN_ID : MLflow에서 모델 실행을 구분하기 위한 ID를 지정
-ENV SERVICE_TYPE : 서버 실행과 서빙 기능을 나누는데 사용되는 환경 변수
+* ENV AWS_ACCESS_KEY_ID or AWS_SECRET_ACCESS_KEY :  AWS 서비스를 사용하기 위한 인증 정보
+* ENV BACKEND_URI : MLflow에서 사용하는 데이터베이스의 위치를 지정
+* ENV ARTIFACT_ROOT : MLflow의 아티펙트 저장위치
+* ENV MLFLOW_TRACKING_URI : MLflow의 트래킹 서버의 URI
+* ENV MODEL_RUN_ID : MLflow에서 모델 실행을 구분하기 위한 ID를 지정
+* ENV SERVICE_TYPE : 서버 실행과 서빙 기능을 나누는데 사용되는 환경 변수
 
 ``` # Dockerfile 예제
 FROM debian:stable-slim
@@ -98,7 +98,8 @@ volumes:
 아티팩트 저장위치는 s3여서 aws key가 필요
 로깅위치는 mlflow서버로 설정
 
-``` #예제코드
+``` 
+# 예제코드
 # 필요한 라이브러리를 불러옵니다.
 import mlflow
 import mlflow.sklearn
