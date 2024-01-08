@@ -1,4 +1,4 @@
-** mlflow 도커 설치
+## mlflow 도커 설치
 
 mlflow용 도커 이미지를 생성
 
@@ -11,7 +11,7 @@ ENV MLFLOW_TRACKING_URI : MLflow의 트래킹 서버의 URI
 ENV MODEL_RUN_ID : MLflow에서 모델 실행을 구분하기 위한 ID를 지정
 ENV SERVICE_TYPE : 서버 실행과 서빙 기능을 나누는데 사용되는 환경 변수
 
-` # Dockerfile 예제
+``` # Dockerfile 예제
 FROM debian:stable-slim
 
 WORKDIR /usr/src/app
@@ -52,14 +52,14 @@ EXPOSE 5000
 
 ENTRYPOINT ["../script/run.sh"]
 
-`
+```
 
 docker compose를 사용해 이미지 빌드
 
 "_build:"  =  Docker 이미지를 한 번만 빌드하는 역할
 "SERVICE_TYPE" 환경 변수를 사용하여 서버 실행과 서빙 기능을 분리
 
-` # docker-compose.yaml 예제
+``` # docker-compose.yaml 예제
 version:  '3'
 services:
 
@@ -89,16 +89,16 @@ services:
         
 volumes:
   data:
-`
+```
 
-** mlflow 로깅
+## mlflow 로깅
 
 각 클라이언트에서 모델을 학습시켜 mlflow 서버로 로깅을 하는 작업
 
 아티팩트 저장위치는 s3여서 aws key가 필요
 로깅위치는 mlflow서버로 설정
 
-` #예제코드
+``` #예제코드
 # 필요한 라이브러리를 불러옵니다.
 import mlflow
 import mlflow.sklearn
@@ -139,20 +139,20 @@ with mlflow.start_run():
 
 # MLflow의 run UUID를 출력합니다.
 print("Model saved in run %s" % mlflow.active_run().info.run_uuid)
-`
+```
 
 ![image](https://github.com/yeardream-de-project-team11/project-team11/assets/89466243/05a8d6f3-e85b-4d69-9e30-ae3b12e8eda6)
 
-** mlflow 서빙
+## mlflow 서빙
 
 기존 mlflow 서빙방법
 model에 할당된 run_id를 사용해서 서빙
-`mlflow models serve -m runs:/<run_id>/model -p 1234`
+```mlflow models serve -m runs:/<run_id>/model -p 1234```
 
 docker compose 파일에서 서빙방법
 SERVICE_TYPE 환경변수를 serving으로하고
  MODEL_RUN_ID를 입력
-`
+```
   serving1:
       <<: *build_img
       restart: unless-stopped
@@ -167,6 +167,6 @@ SERVICE_TYPE 환경변수를 serving으로하고
         - .env
       ports:
         - 9006:5000
-`
+```
 
 
