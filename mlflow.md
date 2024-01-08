@@ -56,8 +56,8 @@ ENTRYPOINT ["../script/run.sh"]
 
 docker compose를 사용해 이미지 빌드
 
-"_build:"  =  Docker 이미지를 한 번만 빌드하는 역할
-"SERVICE_TYPE" 환경 변수를 사용하여 서버 실행과 서빙 기능을 분리
+* "_build:"  =  Docker 이미지를 한 번만 빌드하는 역할
+* "SERVICE_TYPE" 환경 변수를 사용하여 서버 실행과 서빙 기능을 분리
 
 ``` # docker-compose.yaml 예제
 version:  '3'
